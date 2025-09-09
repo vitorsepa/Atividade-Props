@@ -1,9 +1,19 @@
-import Saudacao from './components/Saudacao';
+import CartaoUsuario from './components/CartaoUsuario';
 
 function App() {
   return (
     <div>
-      <Saudacao nome=" tudo certo?" />
+      <h1>Usuários</h1>
+      <CartaoUsuario
+        nome="Vitor C"
+        email="vitor@gmail.com"
+        cargo="Ser insano"
+      />
+      <CartaoUsuario
+        nome="Vicenzo"
+        email="vicenzo@gmail.com"
+        cargo="Arrombado "
+      />
     </div>
   );
 }
