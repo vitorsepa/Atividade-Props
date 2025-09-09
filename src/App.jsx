@@ -1,19 +1,17 @@
-import CartaoUsuario from './components/CartaoUsuario';
+// src/App.jsx
+import ListaDeTarefas from './components/ListaDeTarefas';
 
 function App() {
+  const minhasTarefas = [
+    'Estudar na escola',
+    'Almoçar',
+    'Trabalhar',
+    'Voltar pra casa'
+  ];
+
   return (
     <div>
-      <h1>Usuários</h1>
-      <CartaoUsuario
-        nome="Vitor C"
-        email="vitor@gmail.com"
-        cargo="Ser insano"
-      />
-      <CartaoUsuario
-        nome="Vicenzo"
-        email="vicenzo@gmail.com"
-        cargo="Arrombado "
-      />
+      <ListaDeTarefas tarefas={minhasTarefas} />
     </div>
   );
 }
